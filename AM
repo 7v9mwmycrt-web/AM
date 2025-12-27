@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>عيد ميلاد سعيد يا ملوكتي 👑</title>
+
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(#ffd6e8, #ffffff);
+  padding: 50px;
+}
+
+h2 {
+  color: #ff4d6d;
+}
+
+button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 18px 35px;
+  font-size: 20px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff3355;
+}
+
+#content {
+  display: none;
+  margin-top: 30px;
+}
+
+video {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 15px;
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #ff4d6d;
+  font-size: 18px;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<h2>🎉 كل عام وأنتِ أجمل أشيائي يا ملوكتي 👑💖</h2>
+<p>سويت لك هالمفاجأة من قلبي… اضغطي الزر وشوفي ❤️</p>
+
+<button onclick="showSurprise()">🎂 اضغطي هنا يا ملوكتي</button>
+
+<div id="content">
+  <video controls>
+    <source src="birthday.mp4" type="video/mp4">
+  </video>
+
+  <br>
+
+  <a href="gift.pdf" download>
+    🎁 تحميل الهدية
+  </a>
+</div>
+
+<script>
+function showSurprise() {
+  document.getElementById("content").style.display = "block";
+}
+</script>
+
+</body>
+</html>
